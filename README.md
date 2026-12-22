@@ -66,13 +66,13 @@
 
 Cito CS2 API provides live data for Counter-Strike 2, League of Legends, Dota 2, Call of Duty, Apex Legends, and UFC. It aggregates match scores, player statistics, team rosters, rankings, and skin/item prices across dozens of marketplaces, delivering clean JSON via a single API key. The service includes an MCP server for agent integration and SDKs for JavaScript and Python, targeting developers building esports analytics, betting, or game‑related applications.
 
-**Areas:** Company · Esports · Gaming · Data
+**Areas:** Esports · Gaming · Data · Sports Data · API · Live Scores · Developer Tools · Odds
 
 ## Cito CS2 API on APIs.io
 
 Everything profiled for Cito CS2 API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/citoapi/](https://apis.io/providers/citoapi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (13)
 
 - [Cito UFC API](https://apis.io/apis/citoapi/cito-ufc-api/) — Cito UFC API provides esports data including UFC match info and statistics.
 - [Cito CS2 API BKFC API](https://apis.io/apis/citoapi/citoapi-bkfc-api/) — Bare Knuckle Fighting Championship: every event since 2018, full cards, results, round-by-round punch statistics, fighters, official rankings and live cards.
@@ -85,6 +85,8 @@ Everything profiled for Cito CS2 API is published on APIs.io rather than in this
 - [Cito CS2 API Tennis API](https://apis.io/apis/citoapi/citoapi-tennis-api/) — The Tennis API from Cito CS2 API — 54 operation(s) for tennis.
 - [Cito CS2 API UFC API](https://apis.io/apis/citoapi/citoapi-ufc-api/) — UFC rankings, fighters, fighter profile stats, events, fight cards, bouts, and results.
 - [Cito CS2 API Utility API](https://apis.io/apis/citoapi/citoapi-utility-api/) — Health and status endpoints.
+- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Provides historical golf data, strokes gained, OWGR/WAGR rankings, course layouts, and sportsbook odds (no‑vig consensus, CLV). Data only, not wagering.
+- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Historical golf data, strokes gained, OWGR/WAGR rankings, course layouts, sportsbook odds data (no‑vig consensus, CLV). Data only, not wagering.
 
 ### Published properties
 
@@ -96,11 +98,24 @@ Event-driven and webhook contracts.
 
 - [Citoapi Webhooks](https://apis.io/asyncapis/citoapi/citoapi-webhooks/)
 
-#### JSON Schema (6)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Cito CS2 API Agentic Access](https://apis.io/agentic-access/citoapi/citoapi-agentic-access/)
+
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
 - [BkfcBout](https://apis.io/schemas/citoapi/citoapi-bkfc-bout/)
+- [GolfCourse](https://apis.io/schemas/citoapi/citoapi-golf-course/)
+- [GolfCourseFit](https://apis.io/schemas/citoapi/citoapi-golf-course-fit/)
+- [GolfCourseIntelligence](https://apis.io/schemas/citoapi/citoapi-golf-course-intelligence/)
+- [GolfCourseProfile](https://apis.io/schemas/citoapi/citoapi-golf-course-profile/)
+- [GolfCourseRanking](https://apis.io/schemas/citoapi/citoapi-golf-course-ranking/)
+- [GolfQuote](https://apis.io/schemas/citoapi/citoapi-golf-quote/)
+- [QrGenerateBody](https://apis.io/schemas/citoapi/citoapi-qr-generate-body/)
 - [RafBout](https://apis.io/schemas/citoapi/citoapi-raf-bout/)
 - [LiveMatchDetail](https://apis.io/schemas/citoapi/citoapi-tennis-live-match-detail/)
 - [MatchDetailResponse](https://apis.io/schemas/citoapi/citoapi-tennis-match-detail-response/)
@@ -113,6 +128,20 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Citoapi Context](https://apis.io/jsonld/citoapi/citoapi-context/)
 
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Cito CS2 API Bkfc Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-bkfc-api-phrasing-overlay/)
+- [Cito CS2 API Call Of Duty Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-call-of-duty-api-phrasing-overlay/)
+- [Cito CS2 API Dota 2 Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-dota-2-api-phrasing-overlay/)
+- [Cito CS2 API Fortnite Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-fortnite-api-phrasing-overlay/)
+- [Cito CS2 API Qr Code Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-qr-code-api-phrasing-overlay/)
+- [Cito CS2 API Raf Wrestling Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-raf-wrestling-api-phrasing-overlay/)
+- [Cito CS2 API Tennis Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-tennis-api-phrasing-overlay/)
+- [Cito CS2 API Ufc Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-ufc-api-phrasing-overlay/)
+- [Cito CS2 API Utility Api Phrasing Overlay](https://apis.io/overlays/citoapi/citoapi-utility-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -123,20 +152,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Citoapi Authentication](https://apis.io/security/citoapi/citoapi-authentication/)
-- [Citoapi Domain Security](https://apis.io/security/citoapi/citoapi-domain-security/)
+- [Cito CS2 API Authentication](https://apis.io/security/citoapi/citoapi-authentication/)
+- [Cito CS2 API Domain Security](https://apis.io/security/citoapi/citoapi-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Citoapi Plans Pricing](https://apis.io/plans/citoapi/citoapi-plans-pricing/)
+- [Cito CS2 API Plans Pricing](https://apis.io/plans/citoapi/citoapi-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Citoapi Rate Limits](https://apis.io/rate-limits/citoapi/citoapi-rate-limits/)
+- [Cito CS2 API Rate Limits](https://apis.io/rate-limits/citoapi/citoapi-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cito CS2 API Finops](https://apis.io/finops/citoapi/citoapi-finops/)
 
 ## Where to find this API
 
@@ -157,18 +192,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.0** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.4** — strong · rubric 0.42.1 · scored 2026-12-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 71.2 |
+| Contract quality | 71.9 |
 | Contract governance | 22.0 |
-| Operational transparency | 71.1 |
-| Developer ergonomics | 54.8 |
-| Access clarity | 76.3 |
+| Operational transparency | 64.3 |
+| Developer ergonomics | 53.5 |
+| Access clarity | 76.6 |
 
-**Agent readiness 30.6** — agent-ready
+**Agent readiness 35.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,11 +214,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -193,8 +228,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/citoapi/](https://apis.io/providers/citoapi/).
 
