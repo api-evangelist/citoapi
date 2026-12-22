@@ -66,15 +66,16 @@
 
 Cito CS2 API provides live data for Counter-Strike 2, League of Legends, Dota 2, Call of Duty, Apex Legends, and UFC. It aggregates match scores, player statistics, team rosters, rankings, and skin/item prices across dozens of marketplaces, delivering clean JSON via a single API key. The service includes an MCP server for agent integration and SDKs for JavaScript and Python, targeting developers building esports analytics, betting, or game‑related applications.
 
-**Areas:** Esports · Gaming · Data · Sports Data · API · Live Scores · Developer Tools · Odds
+**Areas:** Esports · Gaming · Data · esports · sports data · API · live scores · player stats · odds · developer tools · AI-ready
 
 ## Cito CS2 API on APIs.io
 
 Everything profiled for Cito CS2 API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/citoapi/](https://apis.io/providers/citoapi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (38)
 
 - [Cito UFC API](https://apis.io/apis/citoapi/cito-ufc-api/) — Cito UFC API provides esports data including UFC match info and statistics.
+- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Cito Golf API provides historical and live golf data, tour information, player headshots, and sportsbook odds.
 - [Cito CS2 API BKFC API](https://apis.io/apis/citoapi/citoapi-bkfc-api/) — Bare Knuckle Fighting Championship: every event since 2018, full cards, results, round-by-round punch statistics, fighters, official rankings and live cards.
 - [Cito CS2 API Call of Duty API](https://apis.io/apis/citoapi/citoapi-call-of-duty-api/) — Call of Duty (CDL) matches, live scores, players, organizations, tournaments, standings, transfers, and leaderboards.
 - [Cito CS2 API CS2 API](https://apis.io/apis/citoapi/citoapi-cs2-api/) — Counter-Strike 2: live matches, results, maps, rounds, teams, players, events, rankings, stats and skins. **Beta.** CS2 is in beta. If anything looks wrong,…
@@ -85,8 +86,32 @@ Everything profiled for Cito CS2 API is published on APIs.io rather than in this
 - [Cito CS2 API Tennis API](https://apis.io/apis/citoapi/citoapi-tennis-api/) — The Tennis API from Cito CS2 API — 54 operation(s) for tennis.
 - [Cito CS2 API UFC API](https://apis.io/apis/citoapi/citoapi-ufc-api/) — UFC rankings, fighters, fighter profile stats, events, fight cards, bouts, and results.
 - [Cito CS2 API Utility API](https://apis.io/apis/citoapi/citoapi-utility-api/) — Health and status endpoints.
-- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Provides historical golf data, strokes gained, OWGR/WAGR rankings, course layouts, and sportsbook odds (no‑vig consensus, CLV). Data only, not wagering.
-- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Historical golf data, strokes gained, OWGR/WAGR rankings, course layouts, sportsbook odds data (no‑vig consensus, CLV). Data only, not wagering.
+- [Cito CS2 API Affliction API](https://apis.io/apis/citoapi/citoapi-affliction-api/) — Affliction: Banned and Day of Reckoning, 2008-2009: cards, results, fighters and official round-by-round stats in /ufc's shape. Fighters with a UFC record…
+- [Cito CS2 API Bellator API](https://apis.io/apis/citoapi/citoapi-bellator-api/) — Bellator fight cards and results from 2009 through 2024, with official round stats for selected bouts on Bellator 131 through 147 and Bellator 172. Fighters…
+- [Cito CS2 API BRAVE CF API](https://apis.io/apis/citoapi/citoapi-brave-cf-api/) — BRAVE Combat Federation (BRAVE CF), every card since BRAVE CF 1 (September 2016) plus upcoming cards: card order, results (winner, method, round, time),…
+- [Cito CS2 API Cage Warriors API](https://apis.io/apis/citoapi/citoapi-cage-warriors-api/) — Cage Warriors since 2002: cards, results, champions, odds, scorecards, referees, and fighter profiles.
+- [Cito CS2 API Coverage API](https://apis.io/apis/citoapi/citoapi-coverage-api/) — The Coverage API from Cito CS2 API, for coverage.
+- [Cito CS2 API Dota2 API](https://apis.io/apis/citoapi/citoapi-dota2-api/) — The Dota2 API from Cito CS2 API, for dota2.
+- [Cito CS2 API DREAM API](https://apis.io/apis/citoapi/citoapi-dream-api/) — DREAM, 2008-2012: cards, results, fighters and official round-by-round stats in /ufc's shape. Fighters with a UFC record share their UFC slug.
+- [Cito CS2 API Elite XC API](https://apis.io/apis/citoapi/citoapi-elitexc-api/) — EliteXC, 2007-2008: cards, results, fighters and official round-by-round stats in /ufc's shape. Fighters with a UFC record share their UFC slug.
+- [Cito CS2 API FNC API](https://apis.io/apis/citoapi/citoapi-fnc-api/) — Fight Nation Championship (FNC), every card since FNC 1 (October 2019) plus upcoming cards: card order, results, weight classes, discipline tagging (MMA,…
+- [Cito CS2 API Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Golf covers the PGA Tour, LIV Golf, DP World Tour, LPGA, Korn Ferry, PGA Tour Champions and majors. Use /golf/tours for tour codes and /golf/coverage for…
+- [Cito CS2 API KSW API](https://apis.io/apis/citoapi/citoapi-ksw-api/) — KSW since 2004: cards, results, divisional rankings, champions, odds, scorecards, referees, and fighter profiles.
+- [Cito CS2 API League of Legends API](https://apis.io/apis/citoapi/citoapi-league-of-legends-api/) — LoL esports: schedule, live games, matches, games, teams, players, leagues, tournaments.
+- [Cito CS2 API LFA API](https://apis.io/apis/citoapi/citoapi-lfa-api/) — Legacy Fighting Alliance (LFA) since 2017: cards, results, odds, referees, and fighter profiles.
+- [Cito CS2 API Lol API](https://apis.io/apis/citoapi/citoapi-lol-api/) — The Lol API from Cito CS2 API, for lol.
+- [Cito CS2 API MMA (all promotions) API](https://apis.io/apis/citoapi/citoapi-mma-all-promotions-api/) — Every non-UFC promotion above at once: a fighter's whole non-UFC career, cross-promotion search and bout queries: cards, results, fighters and official…
+- [Cito CS2 API Odds API](https://apis.io/apis/citoapi/citoapi-odds-api/) — The Odds API from Cito CS2 API, for odds.
+- [Cito CS2 API OKTAGON API](https://apis.io/apis/citoapi/citoapi-oktagon-api/) — OKTAGON MMA, every card since Oktagon 1 (2016) plus the upcoming schedule, with live fight status during a card. Round-by-round stats from Oktagon's own…
+- [Cito CS2 API ONE Championship API](https://apis.io/apis/citoapi/citoapi-one-championship-api/) — ONE Championship since 2011: cards, results, rankings, champions, odds, fighter profiles, and multi-discipline bouts (MMA, Muay Thai, kickboxing, submission…
+- [Cito CS2 API PFL API](https://apis.io/apis/citoapi/citoapi-pfl-api/) — Professional Fighters League, every card since 2018 plus the upcoming schedule, with live fight status during a card. Results only (winner, method, round,…
+- [Cito CS2 API PRIDE API](https://apis.io/apis/citoapi/citoapi-pride-api/) — PRIDE 1 (1997) to PRIDE 34 (2007), Bushido and the Grand Prix shows. PRIDE rounds: 10 minutes, then 5: cards, results, fighters and official round-by-round…
+- [Cito CS2 API RIZIN API](https://apis.io/apis/citoapi/citoapi-rizin-api/) — RIZIN Fighting Federation since 2015: cards, results, champions, odds, scorecards, referees, and fighter profiles.
+- [Cito CS2 API Strikeforce API](https://apis.io/apis/citoapi/citoapi-strikeforce-api/) — Strikeforce and Strikeforce Challengers, 2006-2013: cards, results, fighters and official round-by-round stats in /ufc's shape. Fighters with a UFC record…
+- [Cito CS2 API Valorant API](https://apis.io/apis/citoapi/citoapi-valorant-api/) — The Valorant API from Cito CS2 API, for valorant.
+- [Cito CS2 API WEC API](https://apis.io/apis/citoapi/citoapi-wec-api/) — World Extreme Cagefighting, 2001 until it merged into the UFC in 2010: cards, results, fighters and official round-by-round stats in /ufc's shape. Fighters…
+- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Cito Golf API provides historical golf data, strokes‑gained metrics, OWGR/WAGR rankings, course layouts, and sportsbook odds (no‑vig consensus and CLV).…
+- [Cito Golf API](https://apis.io/apis/citoapi/citoapi-golf-api/) — Cito Golf API provides historical and live golf data, tour information, player headshots, and sportsbook odds.
 
 ### Published properties
 
@@ -104,17 +129,27 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Cito CS2 API Agentic Access](https://apis.io/agentic-access/citoapi/citoapi-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (23)
 
 The data models the API reads and writes.
 
 - [BkfcBout](https://apis.io/schemas/citoapi/citoapi-bkfc-bout/)
+- [DotaFrame](https://apis.io/schemas/citoapi/citoapi-dota-frame/)
+- [DotaLeader](https://apis.io/schemas/citoapi/citoapi-dota-leader/)
+- [DotaLive](https://apis.io/schemas/citoapi/citoapi-dota-live/)
+- [DotaMatch](https://apis.io/schemas/citoapi/citoapi-dota-match/)
+- [DotaProps](https://apis.io/schemas/citoapi/citoapi-dota-props/)
+- [DotaStat](https://apis.io/schemas/citoapi/citoapi-dota-stat/)
 - [GolfCourse](https://apis.io/schemas/citoapi/citoapi-golf-course/)
 - [GolfCourseFit](https://apis.io/schemas/citoapi/citoapi-golf-course-fit/)
 - [GolfCourseIntelligence](https://apis.io/schemas/citoapi/citoapi-golf-course-intelligence/)
 - [GolfCourseProfile](https://apis.io/schemas/citoapi/citoapi-golf-course-profile/)
 - [GolfCourseRanking](https://apis.io/schemas/citoapi/citoapi-golf-course-ranking/)
 - [GolfQuote](https://apis.io/schemas/citoapi/citoapi-golf-quote/)
+- [MmaBout](https://apis.io/schemas/citoapi/citoapi-mma-bout/)
+- [MmaEvent](https://apis.io/schemas/citoapi/citoapi-mma-event/)
+- [MmaFighter](https://apis.io/schemas/citoapi/citoapi-mma-fighter/)
+- [MmaStatRow](https://apis.io/schemas/citoapi/citoapi-mma-stat-row/)
 - [QrGenerateBody](https://apis.io/schemas/citoapi/citoapi-qr-generate-body/)
 - [RafBout](https://apis.io/schemas/citoapi/citoapi-raf-bout/)
 - [LiveMatchDetail](https://apis.io/schemas/citoapi/citoapi-tennis-live-match-detail/)
@@ -192,15 +227,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.4** — strong · rubric 0.42.1 · scored 2026-12-21
+**Kin Score 61.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 71.9 |
+| Contract quality | 71.8 |
 | Contract governance | 22.0 |
 | Operational transparency | 64.3 |
-| Developer ergonomics | 53.5 |
+| Developer ergonomics | 54.8 |
 | Access clarity | 76.6 |
 
 **Agent readiness 35.0** — agent-ready
@@ -233,14 +268,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
-| Oss Agent Tooling | na |
-| Cli | na |
-| Oss License Coverage | na |
-| Usage API | na |
-| MCP Registry Listing | na |
-| Model Metadata | na |
 
-**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/citoapi/](https://apis.io/providers/citoapi/).
 
